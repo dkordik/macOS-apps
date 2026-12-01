@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel>
+<title>Copy History</title>
+<item>
+<title>Build 14</title>
+<pubDate>Tue, 01 Dec 2026 17:54:45 -0600</pubDate>
+<sparkle:version>14</sparkle:version>
+<sparkle:shortVersionString>build 14</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>First release: your last 5 copies (text, images, and files) in a menu bar window</li><li>Click a recent copy, or press 1–4, to swap it back onto the clipboard</li><li>Images show at actual size; two wide screenshots stack for comparison</li><li>History stays in memory only and is cleared on quit; copies an app marks private (as most password managers do) are never shown</li><li>Updates install automatically</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/copy-history-build-14/Copy-History.dmg" type="application/octet-stream" sparkle:edSignature="moi7dzYQNHwZnCdGnjxafj5m9VuRF2CfGuulBUhCFL+tM6XBkElPLEpaJjtiVRvViHAe2oU7NGHg1BO6dIbZBg==" length="3053828"/>
+</item>
+
+</channel>
+</rss>
