@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel>
+<title>Black Menu Bar</title>
+<item>
+<title>Build 1</title>
+<pubDate>Tue, 01 Dec 2026 21:02:27 -0600</pubDate>
+<sparkle:version>1</sparkle:version>
+<sparkle:shortVersionString>build 1</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>First release: a black menu bar that hides the notch on your MacBook</li><li>Click the menu bar icon to turn it on or off; right-click for About and Quit</li><li>Rounded corners under the bar that match macOS windows</li><li>Open at login, and an option to hide the menu bar icon</li><li>Updates install automatically</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/black-menu-bar-build-1/Black-Menu-Bar.dmg" type="application/octet-stream" sparkle:edSignature="Rr7VhQ8wKkOKYdh2jtvGF4kbFP0BanIpmqkOKbPmvua82l1VEnz/PvPU/j4Qcd7lEJftiet6/3lJUwn9kM1QCw==" length="3285200"/>
+</item>
+
+</channel>
+</rss>
