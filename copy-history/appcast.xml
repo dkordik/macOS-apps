@@ -3,6 +3,15 @@
 <channel>
 <title>Copy History</title>
 <item>
+<title>Build 17</title>
+<pubDate>Tue, 01 Dec 2026 21:10:52 -0600</pubDate>
+<sparkle:version>17</sparkle:version>
+<sparkle:shortVersionString>build 17</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>Settings links to the apps site, release notes open from an icon next to the build number, and Check for Updates sits next to an Auto-update checkbox.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/copy-history-build-17/Copy-History.dmg" type="application/octet-stream" sparkle:edSignature="9r7U3jhM4SRECOCpQZJNXASh9s91htA1TeggolpL9o6mXObuUDg8jXsYfHg1B9NAKXYJc5sw55V6XuVEUQd8DA==" length="3279343"/>
+</item>
+<item>
 <title>Build 14</title>
 <pubDate>Tue, 01 Dec 2026 17:54:45 -0600</pubDate>
 <sparkle:version>14</sparkle:version>
@@ -11,6 +20,5 @@
 <description><![CDATA[<ul><li>First release: your last 5 copies (text, images, and files) in a menu bar window</li><li>Click a recent copy, or press 1–4, to swap it back onto the clipboard</li><li>Images show at actual size; two wide screenshots stack for comparison</li><li>History stays in memory only and is cleared on quit; copies an app marks private (as most password managers do) are never shown</li><li>Updates install automatically</li></ul>]]></description>
 <enclosure url="https://github.com/dkordik/macOS-apps/releases/download/copy-history-build-14/Copy-History.dmg" type="application/octet-stream" sparkle:edSignature="moi7dzYQNHwZnCdGnjxafj5m9VuRF2CfGuulBUhCFL+tM6XBkElPLEpaJjtiVRvViHAe2oU7NGHg1BO6dIbZBg==" length="3053828"/>
 </item>
-
 </channel>
 </rss>
