@@ -31,7 +31,7 @@
     font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
     -webkit-font-smoothing: antialiased;
   }
-  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+  main { max-width: 860px;  /* room for the 811pt screenshot at 1:1 */ margin: 0 auto; padding: 24px 16px 48px; }
   nav { margin-bottom: 48px; font-size: 15px; font-weight: 600; text-align: center; }
   nav a { color: var(--muted); text-decoration: none; }
   nav a:hover { color: var(--text); }
@@ -50,6 +50,7 @@
   }
   .download:hover { filter: brightness(1.08); }
   .requirements { color: var(--muted); font-size: 14px; margin-top: 12px; }
+  .screenshot { display: block; margin: 24px auto 0; max-width: 100%; height: auto; }
 </style>
 </head>
 <body>
@@ -63,7 +64,11 @@
     <a class="download" id="download" href="https://github.com/dkordik/macOS-apps/releases/download/space-labels-build-25/Space-Labels.dmg">Download for Mac</a>
     <p class="requirements">Free · Requires macOS 14 or later<span id="build"> · Build 25, Nov 11, 2026</span></p>
   </header>
-
+  <!-- Captured by the app's scripts/screenshot.sh on each release. -->
+  <picture>
+    <source srcset="screenshot-dark.png" media="(prefers-color-scheme: dark)">
+    <img class="screenshot" src="screenshot.png" width="811" height="550" alt="The Space Labels picker under its menu bar item, showing six named Spaces with thumbnails, including a full-screen Music app">
+  </picture>
 </main>
 </body>
 </html>
