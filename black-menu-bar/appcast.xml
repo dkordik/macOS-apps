@@ -3,6 +3,15 @@
 <channel>
 <title>Black Menu Bar</title>
 <item>
+<title>Build 6</title>
+<pubDate>Thu, 03 Dec 2026 13:57:11 -0600</pubDate>
+<sparkle:version>6</sparkle:version>
+<sparkle:shortVersionString>build 6</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>Menu bar text now stays readable on light wallpapers: it turns white on the black bar, and colored icons keep their colors.</li><li>Each desktop gets its own bar, so switching between light and dark desktops no longer hides or flashes the menus.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/black-menu-bar-build-6/Black-Menu-Bar.dmg" type="application/octet-stream" sparkle:edSignature="XA8UaVjVPI1xBY3WglkRIE6GKPMRzdK4a42Vx0Fgm1q52HCwm4YBH9QPeMgY5JzM1jzMM6VPpOTmE3+FA24WBw==" length="3242972"/>
+</item>
+<item>
 <title>Build 4</title>
 <pubDate>Thu, 03 Dec 2026 13:19:45 -0600</pubDate>
 <sparkle:version>4</sparkle:version>
