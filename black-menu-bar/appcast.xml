@@ -3,6 +3,15 @@
 <channel>
 <title>Black Menu Bar</title>
 <item>
+<title>Build 4</title>
+<pubDate>Thu, 03 Dec 2026 13:19:45 -0600</pubDate>
+<sparkle:version>4</sparkle:version>
+<sparkle:shortVersionString>build 4</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>When an update is waiting, the About window now has a "What's new?" link to its release notes.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/black-menu-bar-build-4/Black-Menu-Bar.dmg" type="application/octet-stream" sparkle:edSignature="9J7Ef4tYkhEwg7Lhid5rsVq60DJN9JxicYte4qSQk3rDyvBAu+Ypo9zRabqJnA4y0AvXeTssEBTpXUJI797GCA==" length="3266689"/>
+</item>
+<item>
 <title>Build 1</title>
 <pubDate>Tue, 01 Dec 2026 21:02:27 -0600</pubDate>
 <sparkle:version>1</sparkle:version>
@@ -11,6 +20,5 @@
 <description><![CDATA[<ul><li>First release: a black menu bar that hides the notch on your MacBook</li><li>Click the menu bar icon to turn it on or off; right-click for About and Quit</li><li>Rounded corners under the bar that match macOS windows</li><li>Open at login, and an option to hide the menu bar icon</li><li>Updates install automatically</li></ul>]]></description>
 <enclosure url="https://github.com/dkordik/macOS-apps/releases/download/black-menu-bar-build-1/Black-Menu-Bar.dmg" type="application/octet-stream" sparkle:edSignature="Rr7VhQ8wKkOKYdh2jtvGF4kbFP0BanIpmqkOKbPmvua82l1VEnz/PvPU/j4Qcd7lEJftiet6/3lJUwn9kM1QCw==" length="3285200"/>
 </item>
-
 </channel>
 </rss>
