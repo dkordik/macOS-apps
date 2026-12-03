@@ -3,6 +3,15 @@
 <channel>
 <title>Copy History</title>
 <item>
+<title>Build 20</title>
+<pubDate>Thu, 03 Dec 2026 13:17:29 -0600</pubDate>
+<sparkle:version>20</sparkle:version>
+<sparkle:shortVersionString>build 20</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>Photos and files copied on your iPhone or another device now show their name and icon, and stay in Recent as a dimmed entry once replaced.</li><li>When an update is waiting, a "What's new?" link shows its release notes.</li><li>Fixed text cards in Recent sometimes drawing larger than their slot.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/copy-history-build-20/Copy-History.dmg" type="application/octet-stream" sparkle:edSignature="NqS2aygpkp3MXzO8UR/jFJ8Y00ycPNqH497k2mjDaSG0GaskofZsAxVdf1BBa0nSAg1nX5Vu3AaGPsUpYeMjDA==" length="3300103"/>
+</item>
+<item>
 <title>Build 17</title>
 <pubDate>Tue, 01 Dec 2026 21:10:52 -0600</pubDate>
 <sparkle:version>17</sparkle:version>
