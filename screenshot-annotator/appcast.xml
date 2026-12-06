@@ -3,6 +3,15 @@
 <channel>
 <title>Screenshot Annotator</title>
 <item>
+<title>Build 23</title>
+<pubDate>Sun, 06 Dec 2026 17:21:52 -0600</pubDate>
+<sparkle:version>23</sparkle:version>
+<sparkle:shortVersionString>build 23</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>Retake a screenshot after a 10-second countdown, from the popup.</li><li>Capture Area After 10 Seconds… in the File menu and the menu bar icon's menu.</li><li>The menu bar icon's menu adds Capture Area…, Annotate Clipboard Image and Open….</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/screenshot-annotator-build-23/Screenshot-Annotator.dmg" type="application/octet-stream" sparkle:edSignature="+k3gwS9YBQZ4F7eC251+WsMZ5rk7O2VS97IEIvsOoXjpxOf1p80ZUQfG2h6JJ9W8JZ18umK1yog8p0j1rHfjCA==" length="3306512"/>
+</item>
+<item>
 <title>Build 21</title>
 <pubDate>Sun, 06 Dec 2026 16:41:49 -0600</pubDate>
 <sparkle:version>21</sparkle:version>
@@ -11,6 +20,5 @@
 <description><![CDATA[<ul><li>First release.</li></ul>]]></description>
 <enclosure url="https://github.com/dkordik/macOS-apps/releases/download/screenshot-annotator-build-21/Screenshot-Annotator.dmg" type="application/octet-stream" sparkle:edSignature="9mfdrmeiH+wHiN8+ZBbc4+tXTxtxQzxAlVOKuC3L+DWmp1kfad8k9W5hdIJa1JljBFsIiudQNrO+tKMORo19Cg==" length="3033818"/>
 </item>
-
 </channel>
 </rss>
