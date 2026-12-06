@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screenshot Annotator</title>
+<meta name="description" content="Skitch-inspired annotations over the native macOS screenshots.">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f5f5f7;
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    --accent: #0071e3;
+    --accent-text: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101b2e;
+      --text: #f5f5f7;
+      --muted: #a1a1a6;
+      --accent: #2997ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 820px;  /* room for the 772pt screenshot at 1:1 */ margin: 0 auto; padding: 24px 16px 48px; }
+  nav { margin-bottom: 48px; font-size: 15px; font-weight: 600; text-align: center; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a:hover { color: var(--text); }
+  header { text-align: center; }
+  header img { width: 128px; height: 128px; }
+  h1 { font-size: 44px; line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 8px; }
+  .tagline { font-size: 21px; color: var(--muted); margin: 0 auto 32px; max-width: 32em; }
+  .download {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--accent-text);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 28px;
+    border-radius: 980px;
+  }
+  .download:hover { filter: brightness(1.08); }
+  .requirements { color: var(--muted); font-size: 14px; margin-top: 12px; }
+  .screenshot { display: block; margin: 24px auto 0; max-width: 100%; height: auto; }
+  .card { text-align: center; margin-top: 48px; }
+  .card p { color: var(--muted); max-width: 30em; margin: 0 auto; }
+  .card img { display: block; margin: 16px auto 0; max-width: 100%; height: auto; }
+  .card .setting { margin: 0 auto 20px; border-radius: 10px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), 0 2px 8px rgba(0, 0, 0, 0.08); }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="../">/dkordik/macOS-apps</a></nav>
+  <header>
+    <img src="icon.png" alt="">
+    <h1>Screenshot Annotator</h1>
+    <p class="tagline">Skitch-inspired annotations over the native macOS screenshots</p>
+    <!-- The app's scripts/release.sh rewrites the href and build line on each release. -->
+    <a class="download" id="download" href="https://github.com/dkordik/macOS-apps/releases">Download for Mac</a>
+    <p class="requirements">Free · Requires macOS 14 or later<span id="build"></span></p>
+  </header>
+  <!-- Captured by the app's scripts/screenshot.sh on each release. The editor follows the page's
+       appearance; the page inside it is the opposite one. -->
+  <picture>
+    <source srcset="screenshot-dark.png" media="(prefers-color-scheme: dark)">
+    <img class="screenshot" src="screenshot.png" width="1029" height="644" alt="The Screenshot Annotator editor, marking up a deliberately flawed copy of this page: “Center?” with an arrow at the slightly off-center logo, a hand-drawn “n” to insert into the misspelled name, “Skitch-inspired” highlighted with a tilted “Will people know what Skitch was? 🤔”, “over the” pixelated, and the gray Download button boxed with “Button looks disabled”">
+  </picture>
+
+  <section class="card">
+    <!-- The setting and the card are captured by the app's scripts/screenshot-card.sh (not refreshed by release.sh). -->
+    <picture>
+      <source srcset="setting-dark.png" media="(prefers-color-scheme: dark)">
+      <img class="setting" src="setting.png" width="320" height="68" alt="A checked checkbox: Show popup when a screenshot is copied (⌃⇧⌘3 or ⌃⇧⌘4)">
+    </picture>
+    <p>See a preview when you screenshot to the clipboard (⌃⇧⌘3 or ⌃⇧⌘4). Click the popup to annotate, or just ignore and paste as usual.</p>
+    <picture>
+      <source srcset="card-dark.png" media="(prefers-color-scheme: dark)">
+      <img src="card.png" width="266" height="224" alt="The Screenshot Annotator popup: “Copied to Clipboard” above a thumbnail of the screenshot, and “Click to annotate” with the app icon">
+    </picture>
+  </section>
+
+</main>
+</body>
+</html>
