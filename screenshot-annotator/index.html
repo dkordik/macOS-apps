@@ -52,8 +52,11 @@
   .requirements { color: var(--muted); font-size: 14px; margin-top: 12px; }
   .screenshot { display: block; margin: 24px auto 0; max-width: 100%; height: auto; }
   .card { text-align: center; margin-top: 48px; }
-  .card p { color: var(--muted); max-width: 30em; margin: 0 auto; }
+  .card p { color: var(--muted); max-width: 32em; margin: 0 auto; text-wrap: balance; }
+  .card .keys { white-space: nowrap; }
+  .card kbd { font: inherit; font-size: 0.9em; padding: 1px 6px; border-radius: 6px; background: rgba(127, 127, 127, 0.16); }
   .card img { display: block; margin: 16px auto 0; max-width: 100%; height: auto; }
+  .card .after { margin-top: 16px; }
   .card .setting { margin: 0 auto 20px; border-radius: 10px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), 0 2px 8px rgba(0, 0, 0, 0.08); }
 </style>
 </head>
@@ -81,11 +84,12 @@
       <source srcset="setting-dark.png" media="(prefers-color-scheme: dark)">
       <img class="setting" src="setting.png" width="320" height="68" alt="A checked checkbox: Show popup when a screenshot is copied (⌃⇧⌘3 or ⌃⇧⌘4)">
     </picture>
-    <p>See a preview when you screenshot to the clipboard (⌃⇧⌘3 or ⌃⇧⌘4). Click the popup to annotate, or just ignore and paste as usual.</p>
+    <p>See a preview when you screenshot to the clipboard<br><span class="keys">(<kbd>⌃⇧⌘3</kbd> or <kbd>⌃⇧⌘4</kbd>)</span><br>Click the popup to annotate, or just ignore and paste as usual.</p>
     <picture>
       <source srcset="card-dark.png" media="(prefers-color-scheme: dark)">
-      <img src="card.png" width="266" height="224" alt="The Screenshot Annotator popup: “Copied to Clipboard” above a thumbnail of the screenshot, and “Click to annotate” with the app icon">
+      <img src="card.png" width="296" height="268" alt="The Screenshot Annotator popup: “Copied to Clipboard” above a thumbnail of the screenshot, “Click to annotate” with the app icon, and below a separator, “Retake after 10-second countdown”">
     </picture>
+    <p class="after">Did the thing you were screenshotting hide on you?<br>Retake with a 10-second countdown.</p>
   </section>
 
 </main>
