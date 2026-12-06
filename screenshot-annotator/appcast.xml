@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel>
+<title>Screenshot Annotator</title>
+<item>
+<title>Build 21</title>
+<pubDate>Sun, 06 Dec 2026 16:41:49 -0600</pubDate>
+<sparkle:version>21</sparkle:version>
+<sparkle:shortVersionString>build 21</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>First release.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/screenshot-annotator-build-21/Screenshot-Annotator.dmg" type="application/octet-stream" sparkle:edSignature="9mfdrmeiH+wHiN8+ZBbc4+tXTxtxQzxAlVOKuC3L+DWmp1kfad8k9W5hdIJa1JljBFsIiudQNrO+tKMORo19Cg==" length="3033818"/>
+</item>
+
+</channel>
+</rss>
