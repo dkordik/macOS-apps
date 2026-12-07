@@ -3,6 +3,15 @@
 <channel>
 <title>Black Menu Bar</title>
 <item>
+<title>Build 8</title>
+<pubDate>Mon, 07 Dec 2026 15:54:38 -0600</pubDate>
+<sparkle:version>8</sparkle:version>
+<sparkle:shortVersionString>build 8</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>External displays now get the black menu bar too, with square corners to match the monitor. Turn this off with "Include external displays" in the About window.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/black-menu-bar-build-8/Black-Menu-Bar.dmg" type="application/octet-stream" sparkle:edSignature="nocP3O18zwy67Veep/uX8qYM9INvky6REAenSo67D2C01Tyj4fVfuY1qv3M1lNgfUC6UOvEQxlyYqWWG0svXDQ==" length="3243044"/>
+</item>
+<item>
 <title>Build 7</title>
 <pubDate>Thu, 03 Dec 2026 14:05:07 -0600</pubDate>
 <sparkle:version>7</sparkle:version>
