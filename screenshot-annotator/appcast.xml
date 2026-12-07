@@ -3,6 +3,15 @@
 <channel>
 <title>Screenshot Annotator</title>
 <item>
+<title>Build 26</title>
+<pubDate>Mon, 07 Dec 2026 16:08:13 -0600</pubDate>
+<sparkle:version>26</sparkle:version>
+<sparkle:shortVersionString>build 26</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>A cleaner menu bar icon that sits in line with its neighbors</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/screenshot-annotator-build-26/Screenshot-Annotator.dmg" type="application/octet-stream" sparkle:edSignature="Rtdu1jR0E/jR5QPL7msQyQjB+fPWE5gMmiUSP3z+t+9HnQIOyqrJsKub7izha/G0x5cz2Vmry82Q0QoI/ggiCQ==" length="3306233"/>
+</item>
+<item>
 <title>Build 23</title>
 <pubDate>Sun, 06 Dec 2026 17:21:52 -0600</pubDate>
 <sparkle:version>23</sparkle:version>
