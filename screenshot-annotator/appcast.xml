@@ -3,6 +3,15 @@
 <channel>
 <title>Screenshot Annotator</title>
 <item>
+<title>Build 27</title>
+<pubDate>Tue, 08 Dec 2026 13:11:54 -0600</pubDate>
+<sparkle:version>27</sparkle:version>
+<sparkle:shortVersionString>build 27</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>On first launch, a hint shows where the app lives in the menu bar</li><li>Menu items have matching icons on macOS 26</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/screenshot-annotator-build-27/Screenshot-Annotator.dmg" type="application/octet-stream" sparkle:edSignature="BduIl2rGqiANARNol4SYk6HzmGcvhrdheKQfgjy3d3DW8NVEmV/MFHpwu+cgaOFBBDgxaYq1MKmKku4ADzQpAQ==" length="3313817"/>
+</item>
+<item>
 <title>Build 26</title>
 <pubDate>Mon, 07 Dec 2026 16:08:13 -0600</pubDate>
 <sparkle:version>26</sparkle:version>
