@@ -3,6 +3,15 @@
 <channel>
 <title>Black Menu Bar</title>
 <item>
+<title>Build 9</title>
+<pubDate>Wed, 09 Dec 2026 17:11:09 -0600</pubDate>
+<sparkle:version>9</sparkle:version>
+<sparkle:shortVersionString>build 9</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>New installs now open at login by default. Turn it off with "Open at login" in the About window.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/black-menu-bar-build-9/Black-Menu-Bar.dmg" type="application/octet-stream" sparkle:edSignature="HUr8UilhfF3eKnCM7TKGccGf2YferZeADnobA3Z8ZHBVR7WjIT1iftREWYCR1A5mKtwKMEtomIwNn+XqeFR8Bg==" length="3243288"/>
+</item>
+<item>
 <title>Build 8</title>
 <pubDate>Mon, 07 Dec 2026 15:54:38 -0600</pubDate>
 <sparkle:version>8</sparkle:version>
