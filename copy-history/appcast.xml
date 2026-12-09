@@ -3,6 +3,15 @@
 <channel>
 <title>Copy History</title>
 <item>
+<title>Build 22</title>
+<pubDate>Wed, 09 Dec 2026 17:11:42 -0600</pubDate>
+<sparkle:version>22</sparkle:version>
+<sparkle:shortVersionString>build 22</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>New installs open at login by default. Turn it off with "Open at login" in Settings; existing installs keep their setting.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/copy-history-build-22/Copy-History.dmg" type="application/octet-stream" sparkle:edSignature="Fp1pS3l6E9kbBmZD+96FtCtlJSC2SQjYEVnBMPT+0TghO3VNsu2eiwZ58/hNWf91phCFvEQbJ7Zpa42PdphHAQ==" length="3371387"/>
+</item>
+<item>
 <title>Build 20</title>
 <pubDate>Thu, 03 Dec 2026 13:17:29 -0600</pubDate>
 <sparkle:version>20</sparkle:version>
