@@ -3,6 +3,15 @@
 <channel>
 <title>Screenshot Annotator</title>
 <item>
+<title>Build 32</title>
+<pubDate>Fri, 11 Dec 2026 10:46:25 -0600</pubDate>
+<sparkle:version>32</sparkle:version>
+<sparkle:shortVersionString>build 32</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>Updates now always install the newest version, even if an older one was already downloaded</li><li>New Line shape: choose it from the Shape button or press L</li><li>The sidebar groups Pen with the other drawing tools; Select has its own section</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/screenshot-annotator-build-32/Screenshot-Annotator.dmg" type="application/octet-stream" sparkle:edSignature="DTiB6I8+EKnDT6TneWABVi42zGSM8673FEUF7KFFFWUdRL+83mE2q00xyzJg77gkbdfp/EVp/vwsSChQL4xTBA==" length="3437443"/>
+</item>
+<item>
 <title>Build 31</title>
 <pubDate>Thu, 10 Dec 2026 22:54:48 -0600</pubDate>
 <sparkle:version>31</sparkle:version>
