@@ -3,6 +3,15 @@
 <channel>
 <title>Copy History</title>
 <item>
+<title>Build 23</title>
+<pubDate>Fri, 11 Dec 2026 10:58:43 -0600</pubDate>
+<sparkle:version>23</sparkle:version>
+<sparkle:shortVersionString>build 23</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>Updates now always install the newest version, even if an older one was already downloaded.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/copy-history-build-23/Copy-History.dmg" type="application/octet-stream" sparkle:edSignature="nKB85uCH+MFN5WLls3KEl0v80MW0wvFZ8HRpntKfkdSNviktvYrAn94ZJaZnkf+yvqOCu7ad014RBWzN7/i+BA==" length="3312154"/>
+</item>
+<item>
 <title>Build 22</title>
 <pubDate>Wed, 09 Dec 2026 17:11:42 -0600</pubDate>
 <sparkle:version>22</sparkle:version>
