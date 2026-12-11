@@ -3,6 +3,15 @@
 <channel>
 <title>Screenshot Annotator</title>
 <item>
+<title>Build 29</title>
+<pubDate>Thu, 10 Dec 2026 20:57:14 -0600</pubDate>
+<sparkle:version>29</sparkle:version>
+<sparkle:shortVersionString>build 29</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>Recent Annotations: your annotated screenshots are saved automatically, so you can reopen them and keep editing. Open the app, or choose Window → Recent Annotations (⇧⌘1)</li><li>New Select tool (V): move annotations, or drag the image to pan when zoomed in</li><li>A zoom percentage appears in the toolbar when you're zoomed; click it to return to actual size</li><li>Return now starts a new line in text; press Esc or click elsewhere to finish</li><li>The screenshot popup has a close button when you hover over it, and a more native look</li><li>Capture Area After 10 Seconds keeps counting while a menu is open, so you can capture menus</li><li>"Open…" is now "Open Image…"</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/screenshot-annotator-build-29/Screenshot-Annotator.dmg" type="application/octet-stream" sparkle:edSignature="djvKo8tVNKJvooXQLJyGso5hh6siW5kgnvmzsAKtfdj9HDm361BJpahyPR2MUkuhX9h/Cn3JUn8TErK01/zPBg==" length="3422445"/>
+</item>
+<item>
 <title>Build 28</title>
 <pubDate>Wed, 09 Dec 2026 17:11:47 -0600</pubDate>
 <sparkle:version>28</sparkle:version>
