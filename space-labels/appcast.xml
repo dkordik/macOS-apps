@@ -3,6 +3,15 @@
 <channel>
 <title>Space Labels</title>
 <item>
+<title>Build 39</title>
+<pubDate>Fri, 11 Dec 2026 10:58:49 -0600</pubDate>
+<sparkle:version>39</sparkle:version>
+<sparkle:shortVersionString>build 39</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>Updates now always install the newest version, even if an older one was already downloaded.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/space-labels-build-39/Space-Labels.dmg" type="application/octet-stream" sparkle:edSignature="2TPNX87RosGjYahiMevAGfFP8Wh8x8bLcIs8dyzxCj8/4GAViNbV77TgTbgXcu1tR47ixaAkF8LCDDaoPVdsAg==" length="1973388"/>
+</item>
+<item>
 <title>Build 38</title>
 <pubDate>Wed, 09 Dec 2026 17:14:08 -0600</pubDate>
 <sparkle:version>38</sparkle:version>
