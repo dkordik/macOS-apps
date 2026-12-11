@@ -3,6 +3,15 @@
 <channel>
 <title>Native Resolution</title>
 <item>
+<title>Build 12</title>
+<pubDate>Fri, 11 Dec 2026 11:00:33 -0600</pubDate>
+<sparkle:version>12</sparkle:version>
+<sparkle:shortVersionString>build 12</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>Updates now always install the newest version, even if an older one was already downloaded</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/native-resolution-build-12/Native-Resolution.dmg" type="application/octet-stream" sparkle:edSignature="RoORDYEuCzqBcIPfZY09Gat/IIZsXJ9zTi6D8WRDIrKAFNZar4uVvabRCTLysfPJyj7yP9rtCDDuX6r9Xf4/DA==" length="1918209"/>
+</item>
+<item>
 <title>Build 11</title>
 <pubDate>Thu, 03 Dec 2026 13:19:11 -0600</pubDate>
 <sparkle:version>11</sparkle:version>
