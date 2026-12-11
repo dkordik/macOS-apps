@@ -3,6 +3,15 @@
 <channel>
 <title>Black Menu Bar</title>
 <item>
+<title>Build 10</title>
+<pubDate>Thu, 10 Dec 2026 19:18:13 -0600</pubDate>
+<sparkle:version>10</sparkle:version>
+<sparkle:shortVersionString>build 10</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>iPhone Live Activities in the menu bar keep their dark background on light wallpapers instead of turning light gray.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/black-menu-bar-build-10/Black-Menu-Bar.dmg" type="application/octet-stream" sparkle:edSignature="HM5doG0zRHWmCwmTN6w5oZuQP82FkJN4irq48yRONJw9cZ6/TkNSkF0bxzy1yIN5lebYe0vdYqMHhaxdTM1UAw==" length="3246051"/>
+</item>
+<item>
 <title>Build 9</title>
 <pubDate>Wed, 09 Dec 2026 17:11:09 -0600</pubDate>
 <sparkle:version>9</sparkle:version>
