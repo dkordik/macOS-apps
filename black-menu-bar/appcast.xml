@@ -3,6 +3,15 @@
 <channel>
 <title>Black Menu Bar</title>
 <item>
+<title>Build 13</title>
+<pubDate>Fri, 11 Dec 2026 20:46:41 -0600</pubDate>
+<sparkle:version>13</sparkle:version>
+<sparkle:shortVersionString>build 13</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>On light wallpapers, open menus and status items with their panel open now look like they do on dark wallpapers.</li><li>With more than one display, menu bar text on the displays you're not using now dims like it does on dark wallpapers.</li><li>Updates now always install the newest version, even if an older one was already downloaded.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/black-menu-bar-build-13/Black-Menu-Bar.dmg" type="application/octet-stream" sparkle:edSignature="hqr17mTw48bicFLvGzymZyeLChcinQreVbBsBJgE3jZIn9bBj/bB29L6FlCzvYvB0lruk+875xbS7/avJHwpCA==" length="3265023"/>
+</item>
+<item>
 <title>Build 10</title>
 <pubDate>Thu, 10 Dec 2026 19:18:13 -0600</pubDate>
 <sparkle:version>10</sparkle:version>
