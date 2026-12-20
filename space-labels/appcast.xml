@@ -3,6 +3,15 @@
 <channel>
 <title>Space Labels</title>
 <item>
+<title>Build 40</title>
+<pubDate>Sun, 20 Dec 2026 15:07:12 -0600</pubDate>
+<sparkle:version>40</sparkle:version>
+<sparkle:shortVersionString>build 40</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>Fixed the menu bar label showing the wrong monitor's Space when the pointer reached the top edge of the top monitor.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/space-labels-build-40/Space-Labels.dmg" type="application/octet-stream" sparkle:edSignature="1F/oruiJvNVNSAxkwjThIG/hMO2SJMGScFCfslIwZmQqffzviQEG2SGIJpL7OLxV+D0DpsLmDyU8K8v1KoDWAg==" length="1973820"/>
+</item>
+<item>
 <title>Build 39</title>
 <pubDate>Fri, 11 Dec 2026 10:58:49 -0600</pubDate>
 <sparkle:version>39</sparkle:version>
