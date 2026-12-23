@@ -36,6 +36,7 @@
   nav a { color: var(--muted); text-decoration: none; }
   nav small { display: block; color: var(--muted); font-size: 13px; font-weight: 400; }
   nav a:hover { color: var(--text); }
+  #top { scroll-margin-top: 16px; }
   .top { margin-top: 48px; font-size: 14px; text-align: center; }
   .top a { color: var(--muted); text-decoration: none; }
   .top a:hover { color: var(--text); }
@@ -75,7 +76,7 @@
   <nav><a href="../">/dkordik/macOS-apps*</a><small>*and one Mac helper for Windows</small></nav>
   <header>
     <p class="intro">After hitting a wall trying to set up the “Windows App” for remote access from Mac, and being disappointed with the experiences of popular VNC servers when used from the Screen Sharing app, I bring you…</p>
-    <img src="icon.png" alt="">
+    <img id="top" src="icon.png" alt="">
     <h1>Screen Sharing Helper for Windows</h1>
     <p class="tagline">A Windows VNC server optimized for the macOS Screen Sharing client</p>
     <a class="download" id="download" href="https://github.com/dkordik/macOS-apps/releases/download/screen-sharing-helper-build-165/Screen-Sharing-Helper-Setup.exe">Download for Windows</a>
@@ -109,7 +110,7 @@
     <p class="between">and Dynamic Resolution</p>
     <video class="wide" autoplay muted loop playsinline controls width="1954" height="1396" poster="high-performance-poster.jpg" src="high-performance.mp4" aria-label="A Windows PC in a High Performance session: a fireplace video plays smoothly, then Dynamic Resolution is turned on and the Windows desktop takes the size of the window"></video>
   </section>
-  <p class="top"><a href="#">↑ Back to top</a></p>
+  <p class="top"><a href="#top">↑ Back to top</a></p>
 </main>
 </body>
 </html>
