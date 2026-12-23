@@ -1,0 +1,17 @@
+signature: 38315c1cf9b560364fbf7a799cbad23758134d50d8ef80a6473a3672aa159bfe8cebc982a72912349b15279b7b23e32a2f078b1d00af9b03a2ba15abd49c3d0c
+screen-sharing-helper-update 1
+build: 165
+url: https://github.com/dkordik/macOS-apps/releases/download/screen-sharing-helper-build-165/Screen-Sharing-Helper-Setup.exe
+size: 1656676
+sha256: 3595a4547a1cbda55f269c2b85f29e421d741b88a018554e697cdabc2f3cb527
+min-windows: 10.0.17763
+notes: 165 Dec 23, 2026
+- First release. Connect to your Windows PC from the Mac's built-in Screen Sharing app, with nothing to install on the Mac.
+- Sign in with your Windows account name and password (not your PIN).
+- Standard mode works on any Windows 11 PC. High Performance mode adds sound, smoother video and Dynamic Resolution, and needs NVIDIA graphics.
+- Works with the laptop lid closed, or with no monitor at all.
+- Drag files between your Mac and the PC, and share the clipboard.
+- Command works as the Windows key, Option as Alt.
+- High Performance takes over the PC, as it does on a Mac: its screen goes dark, and its keyboard, mouse and speakers are off. Press Esc on the PC to end the session.
+- Updates install by themselves while nobody is connected. You can turn that off in the About window.
+- The app isn't signed, because I haven't paid Microsoft's $10/month fee for that. If there's enough interest, I will. Until then, Windows may warn you when you install it: click More info, then Run anyway.
