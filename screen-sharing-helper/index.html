@@ -36,6 +36,10 @@
   nav a { color: var(--muted); text-decoration: none; }
   nav small { display: block; color: var(--muted); font-size: 13px; font-weight: 400; }
   nav a:hover { color: var(--text); }
+  .top { margin-top: 48px; font-size: 14px; text-align: center; }
+  .top a { color: var(--muted); text-decoration: none; }
+  .top a:hover { color: var(--text); }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
   header { text-align: center; }
   .intro { color: var(--muted); font-size: 15px; max-width: 38em; margin: 0 auto 32px; text-wrap: balance; }
   header img { width: 128px; height: 128px; }
@@ -105,6 +109,7 @@
     <p class="between">and Dynamic Resolution</p>
     <video class="wide" autoplay muted loop playsinline controls width="1954" height="1396" poster="high-performance-poster.jpg" src="high-performance.mp4" aria-label="A Windows PC in a High Performance session: a fireplace video plays smoothly, then Dynamic Resolution is turned on and the Windows desktop takes the size of the window"></video>
   </section>
+  <p class="top"><a href="#">back to the top ^</a></p>
 </main>
 </body>
 </html>
