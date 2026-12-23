@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screen Sharing Helper for Windows</title>
+<meta name="description" content="A Windows VNC server optimized for the macOS Screen Sharing client.">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f5f5f7;
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    --accent: #0071e3;
+    --accent-text: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101b2e;
+      --text: #f5f5f7;
+      --muted: #a1a1a6;
+      --accent: #2997ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 820px;  /* room for the 772pt screenshot at 1:1 */ margin: 0 auto; padding: 24px 16px 48px; }
+  nav { margin-bottom: 48px; font-size: 15px; font-weight: 600; text-align: center; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav small { display: block; color: var(--muted); font-size: 13px; font-weight: 400; }
+  nav a:hover { color: var(--text); }
+  header { text-align: center; }
+  .intro { color: var(--muted); font-size: 15px; max-width: 38em; margin: 0 auto 32px; text-wrap: balance; }
+  header img { width: 128px; height: 128px; }
+  h1 { font-size: 44px; line-height: 1.1; letter-spacing: -0.02em; margin: 16px 0 8px; }
+  .tagline { text-wrap: balance; font-size: 21px; color: var(--muted); margin: 0 auto 32px; max-width: 32em; }
+  .download {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--accent-text);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 28px;
+    border-radius: 980px;
+  }
+  .download:hover { filter: brightness(1.08); }
+  .requirements { color: var(--muted); font-size: 14px; margin-top: 12px; }
+  footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 64px; }
+  .screenshot { display: block; margin: 24px auto 0; max-width: 100%; height: auto; }
+  .comparison { margin: 20px 0 0; width: min(1280px, 100vw - 32px); position: relative; left: 50%; transform: translateX(-50%); }
+  .wide { display: block; margin: 20px 0 0; width: min(977px, 100vw - 32px); height: auto; position: relative; left: 50%; transform: translateX(-50%); }
+  .labels { display: grid; grid-template-columns: 1fr 1fr; color: var(--muted); font-size: 14px; margin-bottom: 8px; }
+  .comparison video { display: block; width: 100%; height: auto; aspect-ratio: 2560 / 820; object-fit: cover; object-position: 50% 100%; } /* hides the top 180px (label windows) */
+  .card { text-align: center; margin-top: 56px; }
+  .card p { color: var(--muted); max-width: 32em; margin: 0 auto; text-wrap: balance; }
+  .card p.between { margin-top: 32px; }
+  .card img { display: block; margin: 20px auto 0; width: 338px; max-width: 100%; height: auto; }
+  .card img.mac { width: 480px; }
+  .card img.type { width: 470px; }
+  .comparison img { width: 100%; max-width: none; margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="../">/dkordik/macOS-apps*</a><small>*and one Mac helper for Windows</small></nav>
+  <header>
+    <p class="intro">After hitting a wall trying to set up the “Windows App” for remote access from Mac, and being disappointed with the experiences of popular VNC servers when used from the Screen Sharing app, I bring you…</p>
+    <img src="icon.png" alt="">
+    <h1>Screen Sharing Helper for Windows</h1>
+    <p class="tagline">A Windows VNC server optimized for the macOS Screen Sharing client</p>
+    <a class="download" id="download" href="#">Download for Windows</a>
+    <p class="requirements">Free · Requires Windows 11 (64-bit Intel or AMD)<span id="build"></span><br>High Performance mode needs NVIDIA graphics</p>
+  </header>
+
+  <section class="card">
+    <p>Install on the Windows computer, then connect to it from Mac using the native Screen Sharing app</p>
+    <img class="mac" src="mac-connections.png" width="1488" height="1084" alt="The Screen Sharing app on a Mac, listing a Windows PC named My Cool PC (ROGzilla.local) alongside other computers">
+  </section>
+
+  <section class="card">
+    <p>It just works. Pretty performant too, next to popular VNC servers like TightVNC, which are more optimized for their own clients</p>
+    <div class="comparison">
+      <div class="labels"><span>connected to TightVNC server</span><span>connected to Screen Sharing Helper (Standard mode)</span></div>
+      <video autoplay muted loop playsinline controls width="2560" height="1000" poster="side-by-side-poster.jpg" src="side-by-side.mp4" aria-label="The same Windows PC shown side by side through TightVNC on the left and Screen Sharing Helper on the right, playing a fireplace video while windows are opened and dragged"></video>
+    </div>
+  </section>
+
+  <section class="card">
+    <p>Works with the laptop lid closed, or with no monitor at all.<br>A virtual display takes over when there’s no physical one.</p>
+    <div class="comparison">
+      <div class="labels"><span>connected to TightVNC server</span><span>connected to Screen Sharing Helper</span></div>
+      <img src="lid-closed.jpg" width="2576" height="904" alt="The same laptop with its lid closed: TightVNC shows a black screen, Screen Sharing Helper shows the Windows desktop">
+    </div>
+  </section>
+
+  <section class="card">
+    <p>On a fast connection? We also support Screen Sharing’s High Performance mode</p>
+    <img class="type" src="high-performance.png" width="940" height="750" alt="A connection’s settings in the Screen Sharing app on a Mac, with High Performance chosen as the Screen Sharing Type">
+    <p class="between">and Dynamic Resolution</p>
+    <video class="wide" autoplay muted loop playsinline controls width="1954" height="1396" poster="high-performance-poster.jpg" src="high-performance.mp4" aria-label="A Windows PC in a High Performance session: a fireplace video plays smoothly, then Dynamic Resolution is turned on and the Windows desktop takes the size of the window"></video>
+  </section>
+  <footer>Not affiliated with Apple.</footer>
+</main>
+</body>
+</html>
