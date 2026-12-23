@@ -36,6 +36,9 @@
   nav a { color: var(--muted); text-decoration: none; }
   nav small { display: block; color: var(--muted); font-size: 13px; font-weight: 400; }
   nav a:hover { color: var(--text); }
+  .unsigned { color: var(--muted); font-size: 14px; font-weight: 600; max-width: 38em; text-wrap: balance; margin: 16px auto 0; padding: 0; border: 1px solid transparent; border-radius: 12px; transition: font-size .3s, padding .3s, color .3s, border-color .3s; }
+  .unsigned.now { color: var(--text); font-size: 16px; padding: 14px 18px; border-color: var(--muted); }
+  @media (prefers-reduced-motion: reduce) { .unsigned { transition: none; } }
   #top { scroll-margin-top: 16px; }
   .top { margin-top: 48px; font-size: 14px; text-align: center; }
   .top a { color: var(--muted); text-decoration: none; }
@@ -80,6 +83,7 @@
     <h1>Screen Sharing Helper for Windows</h1>
     <p class="tagline">A Windows VNC server optimized for the macOS Screen Sharing client</p>
     <a class="download" id="download" href="https://github.com/dkordik/macOS-apps/releases/download/screen-sharing-helper-build-165/Screen-Sharing-Helper-Setup.zip">Download for Windows</a>
+    <p class="unsigned" id="unsigned">Note: I haven’t paid to get this app signed yet, so you’ll need to click “More info”, then “Run anyway” when Windows SmartScreen stops it.</p>
     <p class="requirements">Free · Requires Windows 11 (64-bit Intel or AMD)<span id="build"> · Build 165, Dec 23, 2026</span><br>High Performance mode needs NVIDIA graphics</p>
   </header>
 
@@ -112,5 +116,8 @@
   </section>
   <p class="top"><a href="#top">↑ Back to top</a></p>
 </main>
+<script>
+  document.getElementById('download').addEventListener('click', () => document.getElementById('unsigned').classList.add('now'));
+</script>
 </body>
 </html>
