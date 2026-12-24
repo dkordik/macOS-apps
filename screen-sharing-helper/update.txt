@@ -1,10 +1,29 @@
-signature: 309c17e059dde20407037c1c632278e3a20945c6ab1124b79847b80351565937cdebf49ac3ece2a242c23f29b923012af3cf67037f80bcbb5966f41391e64a0a
+signature: ad12082f587ed621275fc8063d019318a20cafa3194e141008372aa5276bc6f0ef86b8d4eab5b3546a3b59f4a477f2354dffd3c84b80f4a4712c07df30d78e00
 screen-sharing-helper-update 1
-build: 210
-url: https://github.com/dkordik/macOS-apps/releases/download/screen-sharing-helper-build-210/Screen-Sharing-Helper-Setup.exe
-size: 1701564
-sha256: fa0b14a353103b8b103483cbc7e1dc208b582e0c5e88f49655c868438ba3dcd2
+build: 355
+url: https://github.com/dkordik/macOS-apps/releases/download/screen-sharing-helper-build-355/Screen-Sharing-Helper-Setup.exe
+size: 1763773
+sha256: fcec360d4a1bd95b3dce427cdeae21ef7494370fadbc2d6f7332f01ae05b2632
 min-windows: 10.0.17763
+notes: 355 Dec 24, 2026
+- High Performance can show two displays, and the lock screen now fills the window when you connect to a locked PC.
+- High Performance: the text cursor is easier to see, and clicks land on the exact pixel.
+- Turning sharing on or off, changing the port and automatic updates now need an administrator. Quitting from a standard account only closes that account's icon, and says so.
+- Connections that never finish signing in are now closed after two minutes.
+- Also listens on IPv6 (from your local network only), so connecting by name doesn't stall in some apps.
+- Other VNC viewers: typing accented letters, AltGr and dead keys works, non-English text copies both ways, and the back and forward mouse buttons work.
+- Account names with accents sign in even when pasted.
+- Setup looks sharp on high-resolution screens, and Settings is one window: the port moved in from Advanced.
+- Files dragged from the Mac no longer leave a second copy behind, and updates no longer leave their installer behind.
+- High Performance holds up much better on lossy Wi-Fi, and sessions survive short network outages.
+- If your Mac disappears mid-session (lid closed, Wi-Fi gone) or Screen Sharing stops responding, the PC gets its screen and keyboard back within about half a minute.
+- When a second Mac takes over a High Performance session, the PC stays covered during the handover.
+- Portrait and upside-down monitors are shown the right way up.
+- The tray icon now warns when Windows treats your network as Public, which blocks Macs, and can make it Private.
+- If someone else is signed in at the PC, connecting with another allowed account now asks them first, as a Mac does.
+- Command+L from the Mac locks the PC, like Windows+L.
+- Logs are much smaller, so they keep days of history.
+- The app isn't signed, because I haven't paid Microsoft's $10/month fee for that. If there's enough interest, I will. Until then, Windows may warn you when you install it: click More info, then Run anyway.
 notes: 210 Dec 23, 2026
 - With Dynamic Resolution on, the PC keeps your window's size, even after you sign in at the PC or a game changes the display.
 - Fixed a picture that could stay black or out of date right after connecting.
