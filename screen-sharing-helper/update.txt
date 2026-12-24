@@ -1,10 +1,19 @@
-signature: 38315c1cf9b560364fbf7a799cbad23758134d50d8ef80a6473a3672aa159bfe8cebc982a72912349b15279b7b23e32a2f078b1d00af9b03a2ba15abd49c3d0c
+signature: 309c17e059dde20407037c1c632278e3a20945c6ab1124b79847b80351565937cdebf49ac3ece2a242c23f29b923012af3cf67037f80bcbb5966f41391e64a0a
 screen-sharing-helper-update 1
-build: 165
-url: https://github.com/dkordik/macOS-apps/releases/download/screen-sharing-helper-build-165/Screen-Sharing-Helper-Setup.exe
-size: 1656676
-sha256: 3595a4547a1cbda55f269c2b85f29e421d741b88a018554e697cdabc2f3cb527
+build: 210
+url: https://github.com/dkordik/macOS-apps/releases/download/screen-sharing-helper-build-210/Screen-Sharing-Helper-Setup.exe
+size: 1701564
+sha256: fa0b14a353103b8b103483cbc7e1dc208b582e0c5e88f49655c868438ba3dcd2
 min-windows: 10.0.17763
+notes: 210 Dec 23, 2026
+- With Dynamic Resolution on, the PC keeps your window's size, even after you sign in at the PC or a game changes the display.
+- Fixed a picture that could stay black or out of date right after connecting.
+- When someone moves the mouse at the PC, you now see the pointer move.
+- If another program already uses the port, sharing moves to the next free one, keeps it, and tells you which.
+- Setup and Settings now warn when Windows treats your network as Public, which blocks Macs, and can make it Private.
+- Settings has a new "Windows settings" section, with the network and the sleep settings.
+- Fixed: after a fresh install, sharing with the lid closed or no monitor only worked after a restart.
+- The app isn't signed, because I haven't paid Microsoft's $10/month fee for that. If there's enough interest, I will. Until then, Windows may warn you when you install it: click More info, then Run anyway.
 notes: 165 Dec 23, 2026
 - First release. Connect to your Windows PC from the Mac's built-in Screen Sharing app, with nothing to install on the Mac.
 - Sign in with your Windows account name and password (not your PIN).
