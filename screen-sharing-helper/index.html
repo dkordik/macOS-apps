@@ -68,6 +68,15 @@
   .card { text-align: center; margin-top: 56px; }
   .card p { color: var(--muted); max-width: 32em; margin: 0 auto; text-wrap: balance; }
   .card p.between { margin-top: 32px; }
+  .hplist { text-align: left; max-width: 20em; }
+  .hplist p { margin: 0 0 8px; text-wrap: pretty; }
+  .card h2 { font-size: 28px; line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 10px; }
+  .hprow { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 32px; flex-wrap: nowrap; margin: 20px 0 0 50%; transform: translateX(-50%); width: min(900px, calc(100vw - 32px)); }
+  .hprow img { margin: 0 !important; flex: 0 1 470px; width: 470px; min-width: 0; }
+  @media (max-width: 600px) { .hprow { flex-wrap: wrap; } .hprow img { flex-basis: 100%; } }
+  .hprow .hplist { flex: 0 1 18em; min-width: 14em; }
+  .card ul.features { text-align: left; color: var(--muted); margin: 0; padding-left: 1.2em; }
+  .card ul.features li { margin: 4px 0; }
   .card img { display: block; margin: 20px auto 0; width: 338px; max-width: 100%; height: auto; }
   .card img.mac { width: 480px; }
   .card img.type { width: 470px; }
@@ -109,8 +118,18 @@
   </section>
 
   <section class="card">
-    <p>On a fast connection? We also support Screen Sharing’s High Performance mode</p>
-    <img class="type" src="high-performance.png" width="940" height="750" alt="A connection’s settings in the Screen Sharing app on a Mac, with High Performance chosen as the Screen Sharing Type">
+    <h2>High Performance mode</h2>
+    <div class="hprow">
+      <img class="type" src="high-performance.png" width="940" height="750" alt="A connection’s settings in the Screen Sharing app on a Mac, with High Performance chosen as the Screen Sharing Type">
+      <div class="hplist">
+        <p>On a fast connection? We also support High Performance mode</p>
+        <ul class="features">
+        <li>Sharper, smoother picture</li>
+        <li>Sound</li>
+        <li>Drag and drop files, both ways</li>
+      </ul>
+      </div>
+    </div>
     <p class="between">and Dynamic Resolution</p>
     <video class="wide" autoplay muted loop playsinline controls width="1954" height="1396" poster="high-performance-poster.jpg" src="high-performance.mp4" aria-label="A Windows PC in a High Performance session: a fireplace video plays smoothly, then Dynamic Resolution is turned on and the Windows desktop takes the size of the window"></video>
   </section>
