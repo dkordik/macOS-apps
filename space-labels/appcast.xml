@@ -3,6 +3,15 @@
 <channel>
 <title>Space Labels</title>
 <item>
+<title>Build 42</title>
+<pubDate>Sat, 26 Dec 2026 13:23:40 -0600</pubDate>
+<sparkle:version>42</sparkle:version>
+<sparkle:shortVersionString>build 42</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>Mission Control labels no longer need permission to control your Mac on macOS 27.3.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/space-labels-build-42/Space-Labels.dmg" type="application/octet-stream" sparkle:edSignature="qNRkn4v6PlBNHr3TGgAq+9AMBqTk/OfvtQRd4BNqI0CUhgLpcL7eGgkaTStjipfsfY1fJBQTgJ58M/JHOJpBAw==" length="1984317"/>
+</item>
+<item>
 <title>Build 40</title>
 <pubDate>Sun, 20 Dec 2026 15:07:12 -0600</pubDate>
 <sparkle:version>40</sparkle:version>
