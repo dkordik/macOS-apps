@@ -3,6 +3,15 @@
 <channel>
 <title>Black Menu Bar</title>
 <item>
+<title>Build 16</title>
+<pubDate>Sat, 26 Dec 2026 12:04:46 -0600</pubDate>
+<sparkle:version>16</sparkle:version>
+<sparkle:shortVersionString>build 16</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>The menu bar icon's menu item is now "About &amp; Settings…".</li><li>If macOS's "Show menu bar background" setting is on, which hides the black bar, About &amp; Settings now says so and links to the setting.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/black-menu-bar-build-16/Black-Menu-Bar.dmg" type="application/octet-stream" sparkle:edSignature="LflZ14JBNOyViwjPij5cA4dXcCvxMgXj0aaay9j6W+QPlo+2FMiIq6we1gVNank9XGc63ckJIW09cIXLHMVhBg==" length="3270261"/>
+</item>
+<item>
 <title>Build 13</title>
 <pubDate>Fri, 11 Dec 2026 20:46:41 -0600</pubDate>
 <sparkle:version>13</sparkle:version>
