@@ -3,6 +3,15 @@
 <channel>
 <title>Space Labels</title>
 <item>
+<title>Build 45</title>
+<pubDate>Mon, 28 Dec 2026 16:46:56 -0600</pubDate>
+<sparkle:version>45</sparkle:version>
+<sparkle:shortVersionString>build 45</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li>The picker now opens on every monitor at once, each showing its own Spaces.</li><li>Mission Control labels now show with many desktops, and the current desktop is highlighted.</li><li>Labels stay under their desktops as thumbnails zoom.</li></ul>]]></description>
+<enclosure url="https://github.com/dkordik/macOS-apps/releases/download/space-labels-build-45/Space-Labels.dmg" type="application/octet-stream" sparkle:edSignature="N7U9b1U361b4h1lHfqwQ3HMD8VWeJz0mKY0tLlTICeMEKUxzMpSa1ispNMKU5lGvup0EgAAGtW5eBoWcW7OpCg==" length="2006383"/>
+</item>
+<item>
 <title>Build 43</title>
 <pubDate>Sat, 26 Dec 2026 18:17:14 -0600</pubDate>
 <sparkle:version>43</sparkle:version>
