@@ -1,10 +1,17 @@
-signature: ad12082f587ed621275fc8063d019318a20cafa3194e141008372aa5276bc6f0ef86b8d4eab5b3546a3b59f4a477f2354dffd3c84b80f4a4712c07df30d78e00
+signature: aa6d140191411fc56459bb3ec5ae13aee2e7c69c4c4ff86a5c21a76426d856d87115728b4b8856957658e6d3947b35b605b1040fdac27bb371e76f96d1c8ea05
 screen-sharing-helper-update 1
-build: 355
-url: https://github.com/dkordik/macOS-apps/releases/download/screen-sharing-helper-build-355/Screen-Sharing-Helper-Setup.exe
-size: 1763773
-sha256: fcec360d4a1bd95b3dce427cdeae21ef7494370fadbc2d6f7332f01ae05b2632
+build: 450
+url: https://github.com/dkordik/macOS-apps/releases/download/screen-sharing-helper-build-450/Screen-Sharing-Helper-Setup.exe
+size: 1722836
+sha256: 5019fb0d897eab328ecf1a2900c800dfbc959c533269eebd05691b7dd06405cc
 min-windows: 10.0.17763
+notes: 450 Dec 29, 2026
+- Trackpad scrolling in File Explorer works with your fingers down, not only with a flick, and you can now scroll sideways in folders.
+- High Performance: still text stays sharp, instead of turning blocky every few seconds.
+- High Performance: the picture no longer freezes after a Dynamic Resolution resize when another viewer on the Mac uses the same ports.
+- The app's windows follow your Windows light or dark app theme.
+- Security: opening the app directly no longer starts sharing without a password, and setup no longer leaves the display driver's publisher trusted on your PC.
+- The app isn't signed, because I haven't paid Microsoft's $10/month fee for that. If there's enough interest, I will. Until then, Windows may warn you when you install it: click More info, then Run anyway.
 notes: 355 Dec 24, 2026
 - High Performance can show two displays, and the lock screen now fills the window when you connect to a locked PC.
 - High Performance: the text cursor is easier to see, and clicks land on the exact pixel.
